@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.crunchyroll"
+    namespace = "com.lagradost.crunchyrollprovider"
     compileSdk = 34
 
     defaultConfig {
@@ -15,22 +15,10 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-
-    android {
-  ...
-  compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-  }
 }
 
 kotlin {
     compilerOptions {
         jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
-}
-}
-
-dependencies {
-    implementation("com.github.recloudstream:cloudstream:pre-release")
 }
